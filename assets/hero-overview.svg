@@ -46,7 +46,7 @@
       --accent-ai: oklch(74% 0.19 150);
       --accent-ai-2: oklch(84% 0.21 132);
       --accent-ai-deep: oklch(42% 0.12 150);
-      --accent-tongue: oklch(68% 0.21 14);
+      --accent-tongue: oklch(73% 0.22 16);
       --bg-ai: oklch(17% 0.034 152);
 
       --accent-android: oklch(80% 0.18 152);
@@ -171,14 +171,14 @@
 
   <!-- Round-Edged Credential Pill Buttons -->
   <g transform="translate(52, 240)">
-    <rect x="0" y="0" width="212" height="40" rx="20" class="cred-fs" stroke-width="1.3"/>
-    <text x="106" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">Top 2% NPTEL Cloud (27K+)</text>
+    <rect x="0" y="0" width="224" height="40" rx="20" class="cred-fs" stroke-width="1.3"/>
+    <text x="112" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">Top 2% NPTEL Cloud (27K+)</text>
 
-    <rect x="226" y="0" width="218" height="40" rx="20" class="cred-ai" stroke-width="1.3"/>
-    <text x="335" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">OCI AI &amp; Data Science Certs</text>
+    <rect x="238" y="0" width="232" height="40" rx="20" class="cred-ai" stroke-width="1.3"/>
+    <text x="354" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">OCI AI &amp; Data Science Certs</text>
 
-    <rect x="458" y="0" width="204" height="40" rx="20" class="cred-and" stroke-width="1.3"/>
-    <text x="560" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">Google Play Publisher</text>
+    <rect x="484" y="0" width="204" height="40" rx="20" class="cred-and" stroke-width="1.3"/>
+    <text x="586" y="24.5" text-anchor="middle" class="ink-1 font-body" font-size="13" font-weight="700">Google Play Publisher</text>
   </g>
 
   <!-- Right Structured Engineering Matrix (No Fake Browser/Terminal Chrome) -->

@@ -3,16 +3,16 @@
 
 <div align="center">
   <a href="https://manishrajkamal.me">
-    <img src="./assets/hero-editorial.svg" width="100%" alt="Manish Raj Kamal — Software Engineer" />
+    <img src="./assets/hero-overview.svg" width="100%" alt="Manish Raj Kamal — Software Engineer" />
   </a>
 
   <br /><br />
 
   <!-- Round-Edged Pill Quick-Connect Row -->
-  <a href="https://manishrajkamal.me"><img src="./assets/pills/btn-portfolio.svg" height="35" alt="Portfolio — manishrajkamal.me" /></a>
-  <a href="https://www.linkedin.com/in/manishrajkamal"><img src="./assets/pills/btn-linkedin.svg" height="35" alt="LinkedIn — manishrajkamal" /></a>
-  <a href="https://play.google.com/store/apps/dev?id=6640288247131407010"><img src="./assets/pills/btn-playstore.svg" height="35" alt="Google Play — Silent Eye" /></a>
-  <a href="mailto:mraj773929@gmail.com"><img src="./assets/pills/btn-email.svg" height="35" alt="Email — mraj773929@gmail.com" /></a>
+  <a href="https://manishrajkamal.me"><img src="./assets/pills/connect-portfolio.svg" height="33" alt="Portfolio — manishrajkamal.me" /></a>
+  <a href="https://www.linkedin.com/in/manishrajkamal"><img src="./assets/pills/connect-linkedin.svg" height="33" alt="LinkedIn — manishrajkamal" /></a>
+  <a href="https://play.google.com/store/apps/dev?id=6640288247131407010"><img src="./assets/pills/connect-playstore.svg" height="33" alt="Google Play — Silent Eye" /></a>
+  <a href="mailto:mraj773929@gmail.com"><img src="./assets/pills/connect-email.svg" height="33" alt="Email — mraj773929@gmail.com" /></a>
 </div>
 
 <br />
@@ -22,12 +22,12 @@
 Select any animated domain card to open its dedicated repository showcase, or expand any domain directly below to inspect matching projects inline.
 
 <div align="center">
-  <a href="./tracks/fullstack.md"><img src="./assets/cards/domain-fullstack.svg" width="404" alt="Full-Stack" /></a>
-  <a href="./tracks/ai-python.md"><img src="./assets/cards/domain-ai-python.svg" width="404" alt="AI & Python" /></a>
-  <a href="./tracks/android.md"><img src="./assets/cards/domain-android.svg" width="404" alt="Android Development" /></a>
-  <a href="./tracks/product-based.md"><img src="./assets/cards/domain-product.svg" width="404" alt="Product-Based" /></a>
-  <a href="./tracks/service-based.md"><img src="./assets/cards/domain-service.svg" width="404" alt="Service-Based" /></a>
-  <a href="./tracks/systems-cpp.md"><img src="./assets/cards/domain-systems.svg" width="404" alt="Systems & C++" /></a>
+  <a href="./tracks/fullstack.md"><img src="./assets/cards/fullstack.svg" width="404" alt="Full-Stack" /></a>
+  <a href="./tracks/ai-python.md"><img src="./assets/cards/ai-python.svg" width="404" alt="AI & Python" /></a>
+  <a href="./tracks/android.md"><img src="./assets/cards/android.svg" width="404" alt="Android Development" /></a>
+  <a href="./tracks/product-based.md"><img src="./assets/cards/product.svg" width="404" alt="Product-Based" /></a>
+  <a href="./tracks/service-based.md"><img src="./assets/cards/service.svg" width="404" alt="Service-Based" /></a>
+  <a href="./tracks/systems-cpp.md"><img src="./assets/cards/systems.svg" width="404" alt="Systems & C++" /></a>
 </div>
 
 <br />

@@ -1,13 +1,13 @@
 <!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
      pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Service-Based">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Product-Based">
   <defs>
-    <linearGradient id="cbg_service" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" class="stop-card-service"/>
+    <linearGradient id="cbg_product" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-product"/>
       <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <radialGradient id="corb_service" cx="78%" cy="54%" r="44%">
-      <stop offset="0%" class="stop-glow-service" stop-opacity="0.22"/>
+    <radialGradient id="corb_product" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-product" stop-opacity="0.22"/>
       <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
@@ -37,7 +37,7 @@
       --accent-ai: oklch(74% 0.19 150);
       --accent-ai-2: oklch(84% 0.21 132);
       --accent-ai-deep: oklch(42% 0.12 150);
-      --accent-tongue: oklch(68% 0.21 14);
+      --accent-tongue: oklch(73% 0.22 16);
       --bg-ai: oklch(17% 0.034 152);
 
       --accent-android: oklch(80% 0.18 152);
@@ -93,64 +93,54 @@
     .stop-sys-1 { stop-color: var(--accent-systems); }
     .stop-sys-2 { stop-color: var(--accent-systems-2); }
 
-    .stop-card-service { stop-color: var(--bg-service); }
-    .stop-glow-service { stop-color: var(--accent-service); }
-    .card-frame-service { fill: url(#cbg_service); stroke: var(--accent-service); }
-    .tag-pill-service { fill: var(--bg-void); stroke: var(--accent-service); }
-    .cta-pill-service { fill: var(--accent-service); }
-    .acc1-service { fill: var(--accent-service); }
-    .acc2-service { fill: var(--accent-service-2); }
-    .str1-service { stroke: var(--accent-service); }
-    .str2-service { stroke: var(--accent-service-2); }
+    .stop-card-product { stop-color: var(--bg-product); }
+    .stop-glow-product { stop-color: var(--accent-product); }
+    .card-frame-product { fill: url(#cbg_product); stroke: var(--accent-product); }
+    .tag-pill-product { fill: var(--bg-void); stroke: var(--accent-product); }
+    .cta-pill-product { fill: var(--accent-product); }
+    .acc1-product { fill: var(--accent-product); }
+    .acc2-product { fill: var(--accent-product-2); }
+    .str1-product { stroke: var(--accent-product); }
+    .str2-product { stroke: var(--accent-product-2); }
   </style>
 
   <!-- Card Shell -->
-  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-service" stroke-opacity="0.65" stroke-width="1.6"/>
-  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_service)"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-product" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_product)"/>
 
   <!-- Left Content Column (x=24..214) -->
-  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-service" stroke-opacity="0.7" stroke-width="1.1"/>
-  <text x="88" y="38" text-anchor="middle" class="acc1-service font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">05 // ENTERPRISE</text>
+  <rect x="24" y="22" width="162" height="24" rx="12" class="tag-pill-product" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="105.0" y="38" text-anchor="middle" class="acc1-product font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">04 // ZERO TO ONE</text>
 
-  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Service-Based</text>
-  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">Freelance · Razorpay</text>
-  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">GST · Maps · RBAC</text>
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Product-Based</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">Play Store · Sandboxes</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">DSA · Architecture</text>
 
   <!-- Round-Edged Action Pill Button inside Card -->
-  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-service"/>
-  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">8 Solutions -></text>
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-product"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">8 Projects -></text>
 
   <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
   <g transform="translate(218, 22)">
     
       <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
-      <!-- Cloud Outline -->
-      <path d="M 28,112 A 20,20 0 0,1 36,74 A 28,28 0 0,1 92,65 A 24,24 0 0,1 128,82 A 18,18 0 0,1 124,112 Z"
-            class="surface-elevated str2-service" stroke-width="1.8"/>
-      <!-- Big CW Gear -->
-      <g transform="translate(62, 92)">
-        <g>
-          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
-          <circle cx="0" cy="0" r="18" class="surface-void str1-service" stroke-width="5" stroke-dasharray="6 4.5"/>
-          <circle cx="0" cy="0" r="9" class="surface-elevated str1-service" stroke-width="1.5"/>
-          <circle cx="0" cy="0" r="3.5" class="acc1-service"/>
-        </g>
-      </g>
-      <!-- Small CCW Gear -->
-      <g transform="translate(98, 84)">
-        <g>
-          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6.5s" repeatCount="indefinite"/>
-          <circle cx="0" cy="0" r="12" class="surface-void str2-service" stroke-width="4" stroke-dasharray="4.5 3.5"/>
-          <circle cx="0" cy="0" r="6" class="surface-elevated str2-service" stroke-width="1.3"/>
-          <circle cx="0" cy="0" r="2.2" class="acc2-service"/>
-        </g>
-      </g>
-      <!-- Delivery Pipeline Pulse -->
-      <line x1="24" y1="146" x2="130" y2="146" class="str1-service" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
-      <circle cy="146" r="4" class="acc1-service">
-        <animate attributeName="cx" values="26;128;26" dur="3.2s" repeatCount="indefinite"/>
+      <circle cx="77" cy="94" r="56" fill="none" class="str1-product" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="7 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 77 94" to="360 77 94" dur="16s" repeatCount="indefinite"/>
       </circle>
-      <text x="77" y="168" text-anchor="middle" class="ink-3 font-code" font-size="9.5" font-weight="700">DELIVERY · SLA</text>
+      <circle cx="77" cy="94" r="38" class="surface-elevated str2-product" stroke-opacity="0.45" stroke-width="1.2"/>
+
+      <!-- Launching Rocket -->
+      <g transform="translate(77, 94) rotate(-32)">
+        <animateTransform attributeName="transform" type="translate" values="0,3; 0,-5; 0,3" dur="2.6s" repeatCount="indefinite" additive="sum"/>
+        <path d="M 0,-34 C 13,-18 14,3 10,20 L -10,20 C -14,3 -13,-18 0,-34 Z" class="ink-1 str1-product" stroke-width="1.6"/>
+        <path d="M 0,-34 C 6,-24 10,-14 11,-9 L -11,-9 C -10,-14 -6,-24 0,-34 Z" class="acc2-product"/>
+        <circle cx="0" cy="3" r="6" class="surface-void str2-product" stroke-width="1.8"/>
+        <path d="M -10,9 L -20,24 L -9,19 Z" class="acc1-product"/>
+        <path d="M 10,9 L 20,24 L 9,19 Z" class="acc1-product"/>
+        <path d="M -6,20 L 0,36 L 6,20 Z" class="acc2-product">
+          <animate attributeName="opacity" values="1;0.4;1" dur="0.7s" repeatCount="indefinite"/>
+        </path>
+      </g>
     
   </g>
 </svg>

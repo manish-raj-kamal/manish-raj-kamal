@@ -1,7 +1,7 @@
 <!-- Hallmark · view: domain-detail · theme: obsidian-atelier · slop test: pass -->
 
 <div align="center">
-  <img src="../assets/cards/domain-product.svg" width="460" alt="Product-Based Engineering Card" />
+  <img src="../assets/cards/product.svg" width="460" alt="Product-Based Engineering Card" />
   <br /><br />
   <a href="https://github.com/manish-raj-kamal"><img src="../assets/pills/nav-home.svg" height="34" alt="Profile Home" /></a>
   <a href="./fullstack.md"><img src="../assets/pills/nav-fullstack.svg" height="34" alt="Full-Stack" /></a>
@@ -29,7 +29,7 @@
 <br />
 
 <div align="center">
-  <a href="https://manishrajkamal.me"><img src="../assets/pills/btn-portfolio.svg" height="36" alt="Portfolio" /></a>
-  <a href="https://www.linkedin.com/in/manishrajkamal"><img src="../assets/pills/btn-linkedin.svg" height="36" alt="LinkedIn" /></a>
-  <a href="mailto:mraj773929@gmail.com"><img src="../assets/pills/btn-email.svg" height="36" alt="Email" /></a>
+  <a href="https://manishrajkamal.me"><img src="../assets/pills/connect-portfolio.svg" height="33" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/manishrajkamal"><img src="../assets/pills/connect-linkedin.svg" height="33" alt="LinkedIn" /></a>
+  <a href="mailto:mraj773929@gmail.com"><img src="../assets/pills/connect-email.svg" height="33" alt="Email" /></a>
 </div>
