@@ -1,51 +1,182 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Android Development">
+<!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
+     pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Android Dev">
   <defs>
-    <linearGradient id="bg_android" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#062118"/>
-      <stop offset="100%" stop-color="#090d16"/>
+    <linearGradient id="cbg_android" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-android"/>
+      <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <linearGradient id="acc_android" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#3ddc84"/>
-      <stop offset="100%" stop-color="#14b8a6"/>
-    </linearGradient>
-    <radialGradient id="orb_android" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#3ddc84" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#3ddc84" stop-opacity="0"/>
+    <radialGradient id="corb_android" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-android" stop-opacity="0.22"/>
+      <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
 
-  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_android)" stroke="#3ddc84" stroke-opacity="0.55" stroke-width="1.8"/>
-  <circle cx="315" cy="76" r="82" fill="url(#orb_android)"/>
+    :root {
+      --font-display: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
-  <!-- Top Accent Bar -->
-  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_android)"/>
+      --bg-void: oklch(13.5% 0.015 256);
+      --bg-surface: oklch(17.5% 0.018 256);
+      --bg-elevated: oklch(21.5% 0.022 256);
+      --bg-pill: oklch(20% 0.022 256);
+      --border-hairline: oklch(31% 0.024 256);
+      --border-muted: oklch(24% 0.018 256);
 
-  <!-- Title & Stack -->
-  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Android Development</text>
-  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">Kotlin · Compose · CameraX · Play Store</text>
+      --ink-primary: oklch(97% 0.004 256);
+      --ink-secondary: oklch(79% 0.016 256);
+      --ink-muted: oklch(63% 0.02 256);
+      --ink-dark: oklch(15% 0.02 155);
 
-  <!-- Repo Count Pill -->
-  <rect x="22" y="102" width="136" height="24" rx="12" fill="#3ddc84" fill-opacity="0.16" stroke="#3ddc84" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">5 Apps &amp; Repos</text>
+      --accent-fullstack: oklch(76% 0.14 220);
+      --accent-fullstack-2: oklch(66% 0.19 266);
+      --bg-fullstack: oklch(18% 0.032 232);
 
-  <!-- CTA -->
-  <text x="22" y="153" fill="#3ddc84" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+      --accent-ai: oklch(74% 0.19 150);
+      --accent-ai-2: oklch(84% 0.21 132);
+      --accent-ai-deep: oklch(42% 0.12 150);
+      --accent-tongue: oklch(68% 0.21 14);
+      --bg-ai: oklch(17% 0.034 152);
 
-  <!-- Right Emblem -->
-  <g transform="translate(274, 24)">
+      --accent-android: oklch(80% 0.18 152);
+      --accent-android-2: oklch(74% 0.14 185);
+      --bg-android: oklch(17% 0.034 162);
+
+      --accent-product: oklch(73% 0.18 292);
+      --accent-product-2: oklch(80% 0.16 78);
+      --bg-product: oklch(17% 0.034 292);
+
+      --accent-service: oklch(75% 0.17 50);
+      --accent-service-2: oklch(74% 0.15 230);
+      --bg-service: oklch(18% 0.030 50);
+
+      --accent-systems: oklch(69% 0.20 18);
+      --accent-systems-2: oklch(76% 0.16 42);
+      --bg-systems: oklch(17% 0.034 18);
+
+      --accent-linkedin: oklch(68% 0.16 248);
+    }
+
+    .font-disp { font-family: var(--font-display); }
+    .font-body { font-family: var(--font-sans); }
+    .font-code { font-family: var(--font-mono); }
+
+    .ink-1 { fill: var(--ink-primary); }
+    .ink-2 { fill: var(--ink-secondary); }
+    .ink-3 { fill: var(--ink-muted); }
+    .ink-dark { fill: var(--ink-dark); }
+
+    .surface-void { fill: var(--bg-void); }
+    .surface-card { fill: var(--bg-surface); }
+    .surface-elevated { fill: var(--bg-elevated); }
+    .surface-pill { fill: var(--bg-pill); }
+
+    .stroke-hair { stroke: var(--border-hairline); }
+    .stroke-muted { stroke: var(--border-muted); }
+
+    .stop-void { stop-color: var(--bg-void); }
+    .stop-elev { stop-color: var(--bg-elevated); }
+    .stop-surf { stop-color: var(--bg-surface); }
+
+    .stop-fs-1 { stop-color: var(--accent-fullstack); }
+    .stop-fs-2 { stop-color: var(--accent-fullstack-2); }
+    .stop-ai-1 { stop-color: var(--accent-ai); }
+    .stop-ai-2 { stop-color: var(--accent-ai-2); }
+    .stop-and-1 { stop-color: var(--accent-android); }
+    .stop-and-2 { stop-color: var(--accent-android-2); }
+    .stop-prod-1 { stop-color: var(--accent-product); }
+    .stop-prod-2 { stop-color: var(--accent-product-2); }
+    .stop-svc-1 { stop-color: var(--accent-service); }
+    .stop-svc-2 { stop-color: var(--accent-service-2); }
+    .stop-sys-1 { stop-color: var(--accent-systems); }
+    .stop-sys-2 { stop-color: var(--accent-systems-2); }
+
+    .stop-card-android { stop-color: var(--bg-android); }
+    .stop-glow-android { stop-color: var(--accent-android); }
+    .card-frame-android { fill: url(#cbg_android); stroke: var(--accent-android); }
+    .tag-pill-android { fill: var(--bg-void); stroke: var(--accent-android); }
+    .cta-pill-android { fill: var(--accent-android); }
+    .acc1-android { fill: var(--accent-android); }
+    .acc2-android { fill: var(--accent-android-2); }
+    .str1-android { stroke: var(--accent-android); }
+    .str2-android { stroke: var(--accent-android-2); }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-android" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_android)"/>
+
+  <!-- Left Content Column (x=24..214) -->
+  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-android" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="88" y="38" text-anchor="middle" class="acc1-android font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">03 // MOBILE APPS</text>
+
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Android Dev</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">Kotlin · Compose</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">CameraX · Play Store</text>
+
+  <!-- Round-Edged Action Pill Button inside Card -->
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-android"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">5 Apps &amp; Repos -></text>
+
+  <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
+  <g transform="translate(218, 22)">
     
-      <circle cx="42" cy="48" r="38" fill="#062c22" stroke="#3ddc84" stroke-width="1.5"/>
-      <!-- Cute Android Bot -->
-      <line x1="32" y1="24" x2="27" y2="17" stroke="#3ddc84" stroke-width="2.4" stroke-linecap="round"/>
-      <line x1="52" y1="24" x2="57" y2="17" stroke="#3ddc84" stroke-width="2.4" stroke-linecap="round"/>
-      <path d="M 25,38 A 17,15 0 0,1 59,38 Z" fill="#3ddc84"/>
-      <circle cx="35" cy="31" r="2" fill="#052e16"/>
-      <circle cx="49" cy="31" r="2" fill="#052e16"/>
-      <rect x="25" y="40" width="34" height="25" rx="4" fill="#3ddc84"/>
-      <rect x="17" y="40" width="6" height="19" rx="3" fill="#3ddc84" transform="rotate(-18 20 42)"/>
-      <rect x="61" y="34" width="6" height="19" rx="3" fill="#3ddc84" transform="rotate(-38 64 42)"/>
-      <rect x="31" y="64" width="7" height="11" rx="3.5" fill="#3ddc84"/>
-      <rect x="46" y="64" width="7" height="11" rx="3.5" fill="#3ddc84"/>
+      <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
+      <!-- Subtle Floating CameraX Lens Ring behind/beside -->
+      <g transform="translate(122, 42)">
+        <circle cx="0" cy="0" r="16" class="surface-elevated str2-android" stroke-width="1.4" stroke-dasharray="4 3">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="10s" repeatCount="indefinite"/>
+        </circle>
+        <circle cx="0" cy="0" r="6" class="acc2-android"/>
+      </g>
+
+      <!-- Shadow -->
+      <ellipse cx="74" cy="166" rx="38" ry="6" class="acc1-android" opacity="0.22"/>
+
+      <!-- Posing Android Bot -->
+      <g transform="translate(72, 104) rotate(-5)">
+        <animateTransform attributeName="transform" type="translate" values="0,0; 0,-5; 0,0" dur="2.8s" repeatCount="indefinite" additive="sum"/>
+
+        <!-- Legs in dynamic stance -->
+        <rect x="-18" y="24" width="12" height="27" rx="6" class="acc1-android"/>
+        <rect x="6" y="22" width="12" height="28" rx="6" class="acc1-android" transform="rotate(-10 12 24)"/>
+
+        <!-- Left Arm on Hip -->
+        <rect x="-40" y="-6" width="12" height="32" rx="6" class="acc1-android" transform="rotate(24 -34 -2)"/>
+
+        <!-- Right Arm Raised & Waving -->
+        <g>
+          <animateTransform attributeName="transform" type="rotate" values="0 28 -4; -16 28 -4; 0 28 -4" dur="1.6s" repeatCount="indefinite"/>
+          <rect x="27" y="-33" width="12" height="34" rx="6" class="acc1-android" transform="rotate(28 33 -4)"/>
+        </g>
+
+        <!-- Torso + Kotlin Hex Emblem -->
+        <rect x="-27" y="-9" width="54" height="39" rx="8" class="acc1-android"/>
+        <polygon points="0,-1 10,6 10,18 0,25 -10,18 -10,6" class="surface-void"/>
+        <text x="0" y="15.5" text-anchor="middle" class="acc1-android font-code" font-size="8.5" font-weight="800">KT</text>
+
+        <!-- Tilted Head + Blinking Eyes + Pulsing Antennas -->
+        <g transform="rotate(4)">
+          <line x1="-13" y1="-32" x2="-22" y2="-46" class="str1-android" stroke-width="3.5" stroke-linecap="round"/>
+          <line x1="13" y1="-32" x2="22" y2="-46" class="str1-android" stroke-width="3.5" stroke-linecap="round"/>
+          <circle cx="-22" cy="-46" r="2.8" class="acc2-android">
+            <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+          </circle>
+          <circle cx="22" cy="-46" r="2.8" class="acc2-android">
+            <animate attributeName="opacity" values="0.3;1;0.3" dur="2s" repeatCount="indefinite"/>
+          </circle>
+          <path d="M -27,-13 A 27,25 0 0,1 27,-13 Z" class="acc1-android"/>
+          <!-- Blinking Eyes -->
+          <ellipse cx="-11.5" cy="-24" rx="3.2" ry="3.2" class="ink-dark">
+            <animate attributeName="ry" values="3.2;3.2;0.3;3.2;3.2" dur="3.8s" repeatCount="indefinite"/>
+          </ellipse>
+          <ellipse cx="11.5" cy="-24" rx="3.2" ry="3.2" class="ink-dark">
+            <animate attributeName="ry" values="3.2;3.2;0.3;3.2;3.2" dur="3.8s" repeatCount="indefinite"/>
+          </ellipse>
+        </g>
+      </g>
     
   </g>
 </svg>

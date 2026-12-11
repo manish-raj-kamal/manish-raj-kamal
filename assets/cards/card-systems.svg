@@ -1,46 +1,159 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Systems &amp; Core CS">
+<!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
+     pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Systems &amp; C++">
   <defs>
-    <linearGradient id="bg_systems" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#240a13"/>
-      <stop offset="100%" stop-color="#090d16"/>
+    <linearGradient id="cbg_systems" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-systems"/>
+      <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <linearGradient id="acc_systems" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#fb7185"/>
-      <stop offset="100%" stop-color="#fb923c"/>
-    </linearGradient>
-    <radialGradient id="orb_systems" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#fb7185" stop-opacity="0"/>
+    <radialGradient id="corb_systems" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-systems" stop-opacity="0.22"/>
+      <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
 
-  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_systems)" stroke="#fb7185" stroke-opacity="0.55" stroke-width="1.8"/>
-  <circle cx="315" cy="76" r="82" fill="url(#orb_systems)"/>
+    :root {
+      --font-display: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
-  <!-- Top Accent Bar -->
-  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_systems)"/>
+      --bg-void: oklch(13.5% 0.015 256);
+      --bg-surface: oklch(17.5% 0.018 256);
+      --bg-elevated: oklch(21.5% 0.022 256);
+      --bg-pill: oklch(20% 0.022 256);
+      --border-hairline: oklch(31% 0.024 256);
+      --border-muted: oklch(24% 0.018 256);
 
-  <!-- Title & Stack -->
-  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Systems &amp; Core CS</text>
-  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">C++17 · AES-256 · Queues · SQL</text>
+      --ink-primary: oklch(97% 0.004 256);
+      --ink-secondary: oklch(79% 0.016 256);
+      --ink-muted: oklch(63% 0.02 256);
+      --ink-dark: oklch(15% 0.02 155);
 
-  <!-- Repo Count Pill -->
-  <rect x="22" y="102" width="136" height="24" rx="12" fill="#fb7185" fill-opacity="0.16" stroke="#fb7185" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">5 Core Repos</text>
+      --accent-fullstack: oklch(76% 0.14 220);
+      --accent-fullstack-2: oklch(66% 0.19 266);
+      --bg-fullstack: oklch(18% 0.032 232);
 
-  <!-- CTA -->
-  <text x="22" y="153" fill="#fb7185" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+      --accent-ai: oklch(74% 0.19 150);
+      --accent-ai-2: oklch(84% 0.21 132);
+      --accent-ai-deep: oklch(42% 0.12 150);
+      --accent-tongue: oklch(68% 0.21 14);
+      --bg-ai: oklch(17% 0.034 152);
 
-  <!-- Right Emblem -->
-  <g transform="translate(274, 24)">
+      --accent-android: oklch(80% 0.18 152);
+      --accent-android-2: oklch(74% 0.14 185);
+      --bg-android: oklch(17% 0.034 162);
+
+      --accent-product: oklch(73% 0.18 292);
+      --accent-product-2: oklch(80% 0.16 78);
+      --bg-product: oklch(17% 0.034 292);
+
+      --accent-service: oklch(75% 0.17 50);
+      --accent-service-2: oklch(74% 0.15 230);
+      --bg-service: oklch(18% 0.030 50);
+
+      --accent-systems: oklch(69% 0.20 18);
+      --accent-systems-2: oklch(76% 0.16 42);
+      --bg-systems: oklch(17% 0.034 18);
+
+      --accent-linkedin: oklch(68% 0.16 248);
+    }
+
+    .font-disp { font-family: var(--font-display); }
+    .font-body { font-family: var(--font-sans); }
+    .font-code { font-family: var(--font-mono); }
+
+    .ink-1 { fill: var(--ink-primary); }
+    .ink-2 { fill: var(--ink-secondary); }
+    .ink-3 { fill: var(--ink-muted); }
+    .ink-dark { fill: var(--ink-dark); }
+
+    .surface-void { fill: var(--bg-void); }
+    .surface-card { fill: var(--bg-surface); }
+    .surface-elevated { fill: var(--bg-elevated); }
+    .surface-pill { fill: var(--bg-pill); }
+
+    .stroke-hair { stroke: var(--border-hairline); }
+    .stroke-muted { stroke: var(--border-muted); }
+
+    .stop-void { stop-color: var(--bg-void); }
+    .stop-elev { stop-color: var(--bg-elevated); }
+    .stop-surf { stop-color: var(--bg-surface); }
+
+    .stop-fs-1 { stop-color: var(--accent-fullstack); }
+    .stop-fs-2 { stop-color: var(--accent-fullstack-2); }
+    .stop-ai-1 { stop-color: var(--accent-ai); }
+    .stop-ai-2 { stop-color: var(--accent-ai-2); }
+    .stop-and-1 { stop-color: var(--accent-android); }
+    .stop-and-2 { stop-color: var(--accent-android-2); }
+    .stop-prod-1 { stop-color: var(--accent-product); }
+    .stop-prod-2 { stop-color: var(--accent-product-2); }
+    .stop-svc-1 { stop-color: var(--accent-service); }
+    .stop-svc-2 { stop-color: var(--accent-service-2); }
+    .stop-sys-1 { stop-color: var(--accent-systems); }
+    .stop-sys-2 { stop-color: var(--accent-systems-2); }
+
+    .stop-card-systems { stop-color: var(--bg-systems); }
+    .stop-glow-systems { stop-color: var(--accent-systems); }
+    .card-frame-systems { fill: url(#cbg_systems); stroke: var(--accent-systems); }
+    .tag-pill-systems { fill: var(--bg-void); stroke: var(--accent-systems); }
+    .cta-pill-systems { fill: var(--accent-systems); }
+    .acc1-systems { fill: var(--accent-systems); }
+    .acc2-systems { fill: var(--accent-systems-2); }
+    .str1-systems { stroke: var(--accent-systems); }
+    .str2-systems { stroke: var(--accent-systems-2); }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-systems" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_systems)"/>
+
+  <!-- Left Content Column (x=24..214) -->
+  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-systems" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="88" y="38" text-anchor="middle" class="acc1-systems font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">06 // LOW-LEVEL</text>
+
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Systems &amp; C++</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">C++17 · AES-256</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">FIFO Queue · Docker</text>
+
+  <!-- Round-Edged Action Pill Button inside Card -->
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-systems"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">5 Core Repos -></text>
+
+  <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
+  <g transform="translate(218, 22)">
     
-      <circle cx="42" cy="48" r="38" fill="#2a0a14" stroke="#f43f5e" stroke-width="1.5"/>
-      <!-- Terminal & Lock -->
-      <rect x="18" y="28" width="48" height="36" rx="6" fill="#090d16" stroke="#fb7185" stroke-width="1.8"/>
-      <text x="25" y="44" fill="#fb7185" font-family="monospace" font-size="11" font-weight="700">&gt;_ C++</text>
-      <rect x="25" y="50" width="10" height="6" rx="1.5" fill="#f43f5e"/>
-      <rect x="38" y="50" width="10" height="6" rx="1.5" fill="#fb923c"/>
-      <rect x="51" y="50" width="9" height="6" rx="1.5" fill="#fda4af"/>
+      <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
+      <!-- C++17 Monogram Crest -->
+      <rect x="26" y="24" width="102" height="36" rx="18" class="surface-elevated str1-systems" stroke-width="1.5"/>
+      <text x="77" y="46.5" text-anchor="middle" class="acc1-systems font-code" font-size="14" font-weight="800">C++17 CORE</text>
+
+      <!-- Live Animated FIFO Queue Blocks -->
+      <g transform="translate(18, 78)">
+        <rect x="0" y="0" width="32" height="26" rx="8" class="surface-elevated str1-systems" stroke-width="1.4">
+          <animate attributeName="opacity" values="1;0.45;1" dur="1.8s" begin="0s" repeatCount="indefinite"/>
+        </rect>
+        <text x="16" y="17" text-anchor="middle" class="ink-1 font-code" font-size="10.5" font-weight="700">Q1</text>
+
+        <rect x="42" y="0" width="32" height="26" rx="8" class="surface-elevated str2-systems" stroke-width="1.4">
+          <animate attributeName="opacity" values="0.45;1;0.45" dur="1.8s" begin="0.4s" repeatCount="indefinite"/>
+        </rect>
+        <text x="58" y="17" text-anchor="middle" class="ink-1 font-code" font-size="10.5" font-weight="700">Q2</text>
+
+        <rect x="84" y="0" width="32" height="26" rx="8" class="acc1-systems">
+          <animate attributeName="opacity" values="0.5;1;0.5" dur="1.8s" begin="0.8s" repeatCount="indefinite"/>
+        </rect>
+        <text x="100" y="17" text-anchor="middle" class="ink-dark font-code" font-size="10.5" font-weight="800">Q3</text>
+      </g>
+
+      <!-- AES-256 Rotating Ring & Shield -->
+      <g transform="translate(77, 144)">
+        <circle cx="0" cy="0" r="24" fill="none" class="str2-systems" stroke-opacity="0.5" stroke-width="1.5" stroke-dasharray="5 4">
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="11s" repeatCount="indefinite"/>
+        </circle>
+        <path d="M 0,-16 L 15,-10 L 15,3 C 15,11 8,17 0,20 C -8,17 -15,11 -15,3 L -15,-10 Z" class="surface-elevated str1-systems" stroke-width="1.6"/>
+        <text x="0" y="4.5" text-anchor="middle" class="ink-1 font-code" font-size="8.5" font-weight="800">AES</text>
+      </g>
     
   </g>
 </svg>

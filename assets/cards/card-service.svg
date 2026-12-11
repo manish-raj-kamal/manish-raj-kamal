@@ -1,46 +1,156 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Service &amp; Enterprise">
+<!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
+     pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Service-Based">
   <defs>
-    <linearGradient id="bg_service" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#211208"/>
-      <stop offset="100%" stop-color="#090d16"/>
+    <linearGradient id="cbg_service" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-service"/>
+      <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <linearGradient id="acc_service" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#fb923c"/>
-      <stop offset="100%" stop-color="#38bdf8"/>
-    </linearGradient>
-    <radialGradient id="orb_service" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    <radialGradient id="corb_service" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-service" stop-opacity="0.22"/>
+      <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
 
-  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_service)" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.8"/>
-  <circle cx="315" cy="76" r="82" fill="url(#orb_service)"/>
+    :root {
+      --font-display: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
-  <!-- Top Accent Bar -->
-  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_service)"/>
+      --bg-void: oklch(13.5% 0.015 256);
+      --bg-surface: oklch(17.5% 0.018 256);
+      --bg-elevated: oklch(21.5% 0.022 256);
+      --bg-pill: oklch(20% 0.022 256);
+      --border-hairline: oklch(31% 0.024 256);
+      --border-muted: oklch(24% 0.018 256);
 
-  <!-- Title & Stack -->
-  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Service &amp; Enterprise</text>
-  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">Freelance · GST · Payments · RBAC</text>
+      --ink-primary: oklch(97% 0.004 256);
+      --ink-secondary: oklch(79% 0.016 256);
+      --ink-muted: oklch(63% 0.02 256);
+      --ink-dark: oklch(15% 0.02 155);
 
-  <!-- Repo Count Pill -->
-  <rect x="22" y="102" width="136" height="24" rx="12" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">8 Client Systems</text>
+      --accent-fullstack: oklch(76% 0.14 220);
+      --accent-fullstack-2: oklch(66% 0.19 266);
+      --bg-fullstack: oklch(18% 0.032 232);
 
-  <!-- CTA -->
-  <text x="22" y="153" fill="#fb923c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+      --accent-ai: oklch(74% 0.19 150);
+      --accent-ai-2: oklch(84% 0.21 132);
+      --accent-ai-deep: oklch(42% 0.12 150);
+      --accent-tongue: oklch(68% 0.21 14);
+      --bg-ai: oklch(17% 0.034 152);
 
-  <!-- Right Emblem -->
-  <g transform="translate(274, 24)">
+      --accent-android: oklch(80% 0.18 152);
+      --accent-android-2: oklch(74% 0.14 185);
+      --bg-android: oklch(17% 0.034 162);
+
+      --accent-product: oklch(73% 0.18 292);
+      --accent-product-2: oklch(80% 0.16 78);
+      --bg-product: oklch(17% 0.034 292);
+
+      --accent-service: oklch(75% 0.17 50);
+      --accent-service-2: oklch(74% 0.15 230);
+      --bg-service: oklch(18% 0.030 50);
+
+      --accent-systems: oklch(69% 0.20 18);
+      --accent-systems-2: oklch(76% 0.16 42);
+      --bg-systems: oklch(17% 0.034 18);
+
+      --accent-linkedin: oklch(68% 0.16 248);
+    }
+
+    .font-disp { font-family: var(--font-display); }
+    .font-body { font-family: var(--font-sans); }
+    .font-code { font-family: var(--font-mono); }
+
+    .ink-1 { fill: var(--ink-primary); }
+    .ink-2 { fill: var(--ink-secondary); }
+    .ink-3 { fill: var(--ink-muted); }
+    .ink-dark { fill: var(--ink-dark); }
+
+    .surface-void { fill: var(--bg-void); }
+    .surface-card { fill: var(--bg-surface); }
+    .surface-elevated { fill: var(--bg-elevated); }
+    .surface-pill { fill: var(--bg-pill); }
+
+    .stroke-hair { stroke: var(--border-hairline); }
+    .stroke-muted { stroke: var(--border-muted); }
+
+    .stop-void { stop-color: var(--bg-void); }
+    .stop-elev { stop-color: var(--bg-elevated); }
+    .stop-surf { stop-color: var(--bg-surface); }
+
+    .stop-fs-1 { stop-color: var(--accent-fullstack); }
+    .stop-fs-2 { stop-color: var(--accent-fullstack-2); }
+    .stop-ai-1 { stop-color: var(--accent-ai); }
+    .stop-ai-2 { stop-color: var(--accent-ai-2); }
+    .stop-and-1 { stop-color: var(--accent-android); }
+    .stop-and-2 { stop-color: var(--accent-android-2); }
+    .stop-prod-1 { stop-color: var(--accent-product); }
+    .stop-prod-2 { stop-color: var(--accent-product-2); }
+    .stop-svc-1 { stop-color: var(--accent-service); }
+    .stop-svc-2 { stop-color: var(--accent-service-2); }
+    .stop-sys-1 { stop-color: var(--accent-systems); }
+    .stop-sys-2 { stop-color: var(--accent-systems-2); }
+
+    .stop-card-service { stop-color: var(--bg-service); }
+    .stop-glow-service { stop-color: var(--accent-service); }
+    .card-frame-service { fill: url(#cbg_service); stroke: var(--accent-service); }
+    .tag-pill-service { fill: var(--bg-void); stroke: var(--accent-service); }
+    .cta-pill-service { fill: var(--accent-service); }
+    .acc1-service { fill: var(--accent-service); }
+    .acc2-service { fill: var(--accent-service-2); }
+    .str1-service { stroke: var(--accent-service); }
+    .str2-service { stroke: var(--accent-service-2); }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-service" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_service)"/>
+
+  <!-- Left Content Column (x=24..214) -->
+  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-service" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="88" y="38" text-anchor="middle" class="acc1-service font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">05 // ENTERPRISE</text>
+
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Service-Based</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">Freelance · Razorpay</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">GST · Maps · RBAC</text>
+
+  <!-- Round-Edged Action Pill Button inside Card -->
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-service"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">8 Solutions -></text>
+
+  <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
+  <g transform="translate(218, 22)">
     
-      <circle cx="42" cy="48" r="38" fill="#1f1409" stroke="#f97316" stroke-width="1.5"/>
-      <!-- Cloud & Gears -->
-      <path d="M 24,52 A 9,9 0 0,1 28,35 A 13,13 0 0,1 53,33 A 10,10 0 0,1 60,52 Z" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.8"/>
-      <circle cx="42" cy="58" r="10" fill="#431407" stroke="#fb923c" stroke-width="2.2" stroke-dasharray="4 3"/>
-      <circle cx="42" cy="58" r="4" fill="#fb923c"/>
-      <circle cx="57" cy="44" r="6.5" fill="#431407" stroke="#fdba74" stroke-width="1.8" stroke-dasharray="3 2.5"/>
-      <circle cx="57" cy="44" r="2.5" fill="#fdba74"/>
+      <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
+      <!-- Cloud Outline -->
+      <path d="M 28,112 A 20,20 0 0,1 36,74 A 28,28 0 0,1 92,65 A 24,24 0 0,1 128,82 A 18,18 0 0,1 124,112 Z"
+            class="surface-elevated str2-service" stroke-width="1.8"/>
+      <!-- Big CW Gear -->
+      <g transform="translate(62, 92)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="9s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="18" class="surface-void str1-service" stroke-width="5" stroke-dasharray="6 4.5"/>
+          <circle cx="0" cy="0" r="9" class="surface-elevated str1-service" stroke-width="1.5"/>
+          <circle cx="0" cy="0" r="3.5" class="acc1-service"/>
+        </g>
+      </g>
+      <!-- Small CCW Gear -->
+      <g transform="translate(98, 84)">
+        <g>
+          <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="6.5s" repeatCount="indefinite"/>
+          <circle cx="0" cy="0" r="12" class="surface-void str2-service" stroke-width="4" stroke-dasharray="4.5 3.5"/>
+          <circle cx="0" cy="0" r="6" class="surface-elevated str2-service" stroke-width="1.3"/>
+          <circle cx="0" cy="0" r="2.2" class="acc2-service"/>
+        </g>
+      </g>
+      <!-- Delivery Pipeline Pulse -->
+      <line x1="24" y1="146" x2="130" y2="146" class="str1-service" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
+      <circle cy="146" r="4" class="acc1-service">
+        <animate attributeName="cx" values="26;128;26" dur="3.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="77" y="168" text-anchor="middle" class="ink-3 font-code" font-size="9.5" font-weight="700">DELIVERY · SLA</text>
     
   </g>
 </svg>

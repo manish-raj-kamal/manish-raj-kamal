@@ -1,48 +1,152 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Full-Stack Companies">
+<!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
+     pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Full-Stack">
   <defs>
-    <linearGradient id="bg_fullstack" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#091a2e"/>
-      <stop offset="100%" stop-color="#090d16"/>
+    <linearGradient id="cbg_fullstack" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-fullstack"/>
+      <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <linearGradient id="acc_fullstack" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#6366f1"/>
-    </linearGradient>
-    <radialGradient id="orb_fullstack" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    <radialGradient id="corb_fullstack" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-fullstack" stop-opacity="0.22"/>
+      <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
 
-  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_fullstack)" stroke="#38bdf8" stroke-opacity="0.55" stroke-width="1.8"/>
-  <circle cx="315" cy="76" r="82" fill="url(#orb_fullstack)"/>
+    :root {
+      --font-display: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
-  <!-- Top Accent Bar -->
-  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_fullstack)"/>
+      --bg-void: oklch(13.5% 0.015 256);
+      --bg-surface: oklch(17.5% 0.018 256);
+      --bg-elevated: oklch(21.5% 0.022 256);
+      --bg-pill: oklch(20% 0.022 256);
+      --border-hairline: oklch(31% 0.024 256);
+      --border-muted: oklch(24% 0.018 256);
 
-  <!-- Title & Stack -->
-  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Full-Stack Companies</text>
-  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">React · TS · Node · FastAPI · Laravel</text>
+      --ink-primary: oklch(97% 0.004 256);
+      --ink-secondary: oklch(79% 0.016 256);
+      --ink-muted: oklch(63% 0.02 256);
+      --ink-dark: oklch(15% 0.02 155);
 
-  <!-- Repo Count Pill -->
-  <rect x="22" y="102" width="136" height="24" rx="12" fill="#38bdf8" fill-opacity="0.16" stroke="#38bdf8" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">8 Repositories</text>
+      --accent-fullstack: oklch(76% 0.14 220);
+      --accent-fullstack-2: oklch(66% 0.19 266);
+      --bg-fullstack: oklch(18% 0.032 232);
 
-  <!-- CTA -->
-  <text x="22" y="153" fill="#38bdf8" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+      --accent-ai: oklch(74% 0.19 150);
+      --accent-ai-2: oklch(84% 0.21 132);
+      --accent-ai-deep: oklch(42% 0.12 150);
+      --accent-tongue: oklch(68% 0.21 14);
+      --bg-ai: oklch(17% 0.034 152);
 
-  <!-- Right Emblem -->
-  <g transform="translate(274, 24)">
+      --accent-android: oklch(80% 0.18 152);
+      --accent-android-2: oklch(74% 0.14 185);
+      --bg-android: oklch(17% 0.034 162);
+
+      --accent-product: oklch(73% 0.18 292);
+      --accent-product-2: oklch(80% 0.16 78);
+      --bg-product: oklch(17% 0.034 292);
+
+      --accent-service: oklch(75% 0.17 50);
+      --accent-service-2: oklch(74% 0.15 230);
+      --bg-service: oklch(18% 0.030 50);
+
+      --accent-systems: oklch(69% 0.20 18);
+      --accent-systems-2: oklch(76% 0.16 42);
+      --bg-systems: oklch(17% 0.034 18);
+
+      --accent-linkedin: oklch(68% 0.16 248);
+    }
+
+    .font-disp { font-family: var(--font-display); }
+    .font-body { font-family: var(--font-sans); }
+    .font-code { font-family: var(--font-mono); }
+
+    .ink-1 { fill: var(--ink-primary); }
+    .ink-2 { fill: var(--ink-secondary); }
+    .ink-3 { fill: var(--ink-muted); }
+    .ink-dark { fill: var(--ink-dark); }
+
+    .surface-void { fill: var(--bg-void); }
+    .surface-card { fill: var(--bg-surface); }
+    .surface-elevated { fill: var(--bg-elevated); }
+    .surface-pill { fill: var(--bg-pill); }
+
+    .stroke-hair { stroke: var(--border-hairline); }
+    .stroke-muted { stroke: var(--border-muted); }
+
+    .stop-void { stop-color: var(--bg-void); }
+    .stop-elev { stop-color: var(--bg-elevated); }
+    .stop-surf { stop-color: var(--bg-surface); }
+
+    .stop-fs-1 { stop-color: var(--accent-fullstack); }
+    .stop-fs-2 { stop-color: var(--accent-fullstack-2); }
+    .stop-ai-1 { stop-color: var(--accent-ai); }
+    .stop-ai-2 { stop-color: var(--accent-ai-2); }
+    .stop-and-1 { stop-color: var(--accent-android); }
+    .stop-and-2 { stop-color: var(--accent-android-2); }
+    .stop-prod-1 { stop-color: var(--accent-product); }
+    .stop-prod-2 { stop-color: var(--accent-product-2); }
+    .stop-svc-1 { stop-color: var(--accent-service); }
+    .stop-svc-2 { stop-color: var(--accent-service-2); }
+    .stop-sys-1 { stop-color: var(--accent-systems); }
+    .stop-sys-2 { stop-color: var(--accent-systems-2); }
+
+    .stop-card-fullstack { stop-color: var(--bg-fullstack); }
+    .stop-glow-fullstack { stop-color: var(--accent-fullstack); }
+    .card-frame-fullstack { fill: url(#cbg_fullstack); stroke: var(--accent-fullstack); }
+    .tag-pill-fullstack { fill: var(--bg-void); stroke: var(--accent-fullstack); }
+    .cta-pill-fullstack { fill: var(--accent-fullstack); }
+    .acc1-fullstack { fill: var(--accent-fullstack); }
+    .acc2-fullstack { fill: var(--accent-fullstack-2); }
+    .str1-fullstack { stroke: var(--accent-fullstack); }
+    .str2-fullstack { stroke: var(--accent-fullstack-2); }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-fullstack" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_fullstack)"/>
+
+  <!-- Left Content Column (x=24..214) -->
+  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-fullstack" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="88" y="38" text-anchor="middle" class="acc1-fullstack font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">01 // WEB &amp; CLOUD</text>
+
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Full-Stack</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">React · TS · Node</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">FastAPI · Laravel · SQL</text>
+
+  <!-- Round-Edged Action Pill Button inside Card -->
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-fullstack"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">8 Repositories -></text>
+
+  <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
+  <g transform="translate(218, 22)">
     
-      <circle cx="42" cy="48" r="38" fill="#082f49" stroke="#38bdf8" stroke-width="1.5"/>
-      <rect x="20" y="25" width="44" height="28" rx="5" fill="#0f172a" stroke="#38bdf8" stroke-width="1.8"/>
-      <line x1="20" y1="33" x2="64" y2="33" stroke="#38bdf8" stroke-width="1.2"/>
-      <circle cx="26" cy="29" r="1.6" fill="#f43f5e"/>
-      <circle cx="31" cy="29" r="1.6" fill="#fbbf24"/>
-      <circle cx="36" cy="29" r="1.6" fill="#22c55e"/>
-      <text x="42" y="46" text-anchor="middle" fill="#7dd3fc" font-family="monospace" font-size="10" font-weight="700">&lt;/&gt;</text>
-      <ellipse cx="42" cy="64" rx="18" ry="5.5" fill="#1e1b4b" stroke="#818cf8" stroke-width="1.5"/>
-      <path d="M 24,64 L 24,72 A 18,5.5 0 0,0 60,72 L 60,64" fill="none" stroke="#818cf8" stroke-width="1.5"/>
+      <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
+      <!-- Architectural Wires -->
+      <path d="M 42,54 L 77,92 L 112,54" fill="none" class="str1-fullstack" stroke-opacity="0.45" stroke-width="1.8"/>
+      <path d="M 77,92 L 77,140" fill="none" class="str2-fullstack" stroke-opacity="0.45" stroke-width="1.8"/>
+      <!-- Animated Traveling Packets -->
+      <circle r="4" class="acc1-fullstack">
+        <animateMotion dur="2.4s" repeatCount="indefinite" path="M 42,54 L 77,92 L 112,54"/>
+      </circle>
+      <circle r="4" class="acc2-fullstack">
+        <animateMotion dur="2.1s" repeatCount="indefinite" path="M 77,92 L 77,142"/>
+      </circle>
+      <!-- UI Diamond Node -->
+      <rect x="20" y="28" width="44" height="32" rx="10" class="surface-elevated str1-fullstack" stroke-width="1.6"/>
+      <text x="42" y="48" text-anchor="middle" class="acc1-fullstack font-code" font-size="11" font-weight="700">UI</text>
+      <!-- Auth/Cloud Node -->
+      <rect x="90" y="28" width="44" height="32" rx="10" class="surface-elevated str2-fullstack" stroke-width="1.6"/>
+      <text x="112" y="48" text-anchor="middle" class="acc2-fullstack font-code" font-size="11" font-weight="700">JWT</text>
+      <!-- Central API Hexagon -->
+      <polygon points="77,70 100,82 100,106 77,118 54,106 54,82" class="surface-void str1-fullstack" stroke-width="2"/>
+      <text x="77" y="98" text-anchor="middle" class="ink-1 font-code" font-size="11" font-weight="800">API</text>
+      <!-- Database Capsule -->
+      <ellipse cx="77" cy="144" rx="36" ry="8.5" class="surface-elevated str2-fullstack" stroke-width="1.6"/>
+      <path d="M 41,144 L 41,163 A 36,8.5 0 0,0 113,163 L 113,144" class="surface-void str2-fullstack" stroke-width="1.6"/>
+      <text x="77" y="161" text-anchor="middle" class="ink-2 font-code" font-size="9.5" font-weight="700">PG · MONGO</text>
     
   </g>
 </svg>

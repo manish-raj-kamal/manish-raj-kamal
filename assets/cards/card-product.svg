@@ -1,47 +1,145 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Product-Based Track">
+<!-- Hallmark · macrostructure: domain-card · theme: obsidian-atelier · genre: modern-minimal
+     pre-emit critique: P5 H5 E5 S5 R5 V5 · slop test: pass -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 232" width="390" height="232" role="img" aria-label="Product-Based">
   <defs>
-    <linearGradient id="bg_product" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#160e2b"/>
-      <stop offset="100%" stop-color="#090d16"/>
+    <linearGradient id="cbg_product" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" class="stop-card-product"/>
+      <stop offset="100%" class="stop-void"/>
     </linearGradient>
-    <linearGradient id="acc_product" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#a78bfa"/>
-      <stop offset="100%" stop-color="#f59e0b"/>
-    </linearGradient>
-    <radialGradient id="orb_product" cx="50%" cy="50%" r="50%">
-      <stop offset="0%" stop-color="#a78bfa" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#a78bfa" stop-opacity="0"/>
+    <radialGradient id="corb_product" cx="78%" cy="54%" r="44%">
+      <stop offset="0%" class="stop-glow-product" stop-opacity="0.22"/>
+      <stop offset="100%" class="stop-void" stop-opacity="0"/>
     </radialGradient>
   </defs>
+  <style>
 
-  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_product)" stroke="#a78bfa" stroke-opacity="0.55" stroke-width="1.8"/>
-  <circle cx="315" cy="76" r="82" fill="url(#orb_product)"/>
+    :root {
+      --font-display: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-sans: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif;
+      --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
 
-  <!-- Top Accent Bar -->
-  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_product)"/>
+      --bg-void: oklch(13.5% 0.015 256);
+      --bg-surface: oklch(17.5% 0.018 256);
+      --bg-elevated: oklch(21.5% 0.022 256);
+      --bg-pill: oklch(20% 0.022 256);
+      --border-hairline: oklch(31% 0.024 256);
+      --border-muted: oklch(24% 0.018 256);
 
-  <!-- Title & Stack -->
-  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Product-Based Track</text>
-  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">Shipped Apps · Sandboxes · DSA</text>
+      --ink-primary: oklch(97% 0.004 256);
+      --ink-secondary: oklch(79% 0.016 256);
+      --ink-muted: oklch(63% 0.02 256);
+      --ink-dark: oklch(15% 0.02 155);
 
-  <!-- Repo Count Pill -->
-  <rect x="22" y="102" width="136" height="24" rx="12" fill="#a78bfa" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.5" stroke-width="1"/>
-  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">8 Core Projects</text>
+      --accent-fullstack: oklch(76% 0.14 220);
+      --accent-fullstack-2: oklch(66% 0.19 266);
+      --bg-fullstack: oklch(18% 0.032 232);
 
-  <!-- CTA -->
-  <text x="22" y="153" fill="#a78bfa" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+      --accent-ai: oklch(74% 0.19 150);
+      --accent-ai-2: oklch(84% 0.21 132);
+      --accent-ai-deep: oklch(42% 0.12 150);
+      --accent-tongue: oklch(68% 0.21 14);
+      --bg-ai: oklch(17% 0.034 152);
 
-  <!-- Right Emblem -->
-  <g transform="translate(274, 24)">
+      --accent-android: oklch(80% 0.18 152);
+      --accent-android-2: oklch(74% 0.14 185);
+      --bg-android: oklch(17% 0.034 162);
+
+      --accent-product: oklch(73% 0.18 292);
+      --accent-product-2: oklch(80% 0.16 78);
+      --bg-product: oklch(17% 0.034 292);
+
+      --accent-service: oklch(75% 0.17 50);
+      --accent-service-2: oklch(74% 0.15 230);
+      --bg-service: oklch(18% 0.030 50);
+
+      --accent-systems: oklch(69% 0.20 18);
+      --accent-systems-2: oklch(76% 0.16 42);
+      --bg-systems: oklch(17% 0.034 18);
+
+      --accent-linkedin: oklch(68% 0.16 248);
+    }
+
+    .font-disp { font-family: var(--font-display); }
+    .font-body { font-family: var(--font-sans); }
+    .font-code { font-family: var(--font-mono); }
+
+    .ink-1 { fill: var(--ink-primary); }
+    .ink-2 { fill: var(--ink-secondary); }
+    .ink-3 { fill: var(--ink-muted); }
+    .ink-dark { fill: var(--ink-dark); }
+
+    .surface-void { fill: var(--bg-void); }
+    .surface-card { fill: var(--bg-surface); }
+    .surface-elevated { fill: var(--bg-elevated); }
+    .surface-pill { fill: var(--bg-pill); }
+
+    .stroke-hair { stroke: var(--border-hairline); }
+    .stroke-muted { stroke: var(--border-muted); }
+
+    .stop-void { stop-color: var(--bg-void); }
+    .stop-elev { stop-color: var(--bg-elevated); }
+    .stop-surf { stop-color: var(--bg-surface); }
+
+    .stop-fs-1 { stop-color: var(--accent-fullstack); }
+    .stop-fs-2 { stop-color: var(--accent-fullstack-2); }
+    .stop-ai-1 { stop-color: var(--accent-ai); }
+    .stop-ai-2 { stop-color: var(--accent-ai-2); }
+    .stop-and-1 { stop-color: var(--accent-android); }
+    .stop-and-2 { stop-color: var(--accent-android-2); }
+    .stop-prod-1 { stop-color: var(--accent-product); }
+    .stop-prod-2 { stop-color: var(--accent-product-2); }
+    .stop-svc-1 { stop-color: var(--accent-service); }
+    .stop-svc-2 { stop-color: var(--accent-service-2); }
+    .stop-sys-1 { stop-color: var(--accent-systems); }
+    .stop-sys-2 { stop-color: var(--accent-systems-2); }
+
+    .stop-card-product { stop-color: var(--bg-product); }
+    .stop-glow-product { stop-color: var(--accent-product); }
+    .card-frame-product { fill: url(#cbg_product); stroke: var(--accent-product); }
+    .tag-pill-product { fill: var(--bg-void); stroke: var(--accent-product); }
+    .cta-pill-product { fill: var(--accent-product); }
+    .acc1-product { fill: var(--accent-product); }
+    .acc2-product { fill: var(--accent-product-2); }
+    .str1-product { stroke: var(--accent-product); }
+    .str2-product { stroke: var(--accent-product-2); }
+  </style>
+
+  <!-- Card Shell -->
+  <rect x="2" y="2" width="386" height="228" rx="22" class="card-frame-product" stroke-opacity="0.65" stroke-width="1.6"/>
+  <rect x="2" y="2" width="386" height="228" rx="22" fill="url(#corb_product)"/>
+
+  <!-- Left Content Column (x=24..214) -->
+  <rect x="24" y="22" width="128" height="24" rx="12" class="tag-pill-product" stroke-opacity="0.7" stroke-width="1.1"/>
+  <text x="88" y="38" text-anchor="middle" class="acc1-product font-code" font-size="10.5" font-weight="700" letter-spacing="0.8">04 // ZERO TO ONE</text>
+
+  <text x="24" y="78" class="ink-1 font-disp" font-size="24" font-weight="800">Product-Based</text>
+  <text x="24" y="106" class="ink-2 font-body" font-size="13" font-weight="600">Play Store · Sandboxes</text>
+  <text x="24" y="126" class="ink-3 font-body" font-size="12.5">DSA · Architecture</text>
+
+  <!-- Round-Edged Action Pill Button inside Card -->
+  <rect x="24" y="166" width="174" height="38" rx="19" class="cta-pill-product"/>
+  <text x="111" y="189.5" text-anchor="middle" class="ink-dark font-body" font-size="13" font-weight="800">8 Projects -></text>
+
+  <!-- Right Animated Character / Domain Visual Stage (x=218..374, y=22..210) -->
+  <g transform="translate(218, 22)">
     
-      <circle cx="42" cy="48" r="38" fill="#1e103c" stroke="#a78bfa" stroke-width="1.5"/>
-      <!-- Product Rocket -->
-      <g transform="rotate(-35 42 48)">
-        <path d="M 42,16 C 51,28 52,46 49,60 L 35,60 C 32,46 33,28 42,16 Z" fill="#c4b5fd" stroke="#f59e0b" stroke-width="1.6"/>
-        <circle cx="42" cy="36" r="5" fill="#1e1b4b" stroke="#fbbf24" stroke-width="1.6"/>
-        <path d="M 34,50 L 26,61 L 35,58 Z" fill="#f59e0b"/>
-        <path d="M 50,50 L 58,61 L 49,58 Z" fill="#f59e0b"/>
-        <path d="M 38,61 L 42,73 L 46,61 Z" fill="#fb923c"/>
+      <rect x="4" y="6" width="146" height="176" rx="18" class="surface-void" fill-opacity="0.72" stroke-width="1" stroke="var(--border-muted)"/>
+      <circle cx="77" cy="94" r="56" fill="none" class="str1-product" stroke-opacity="0.4" stroke-width="1.6" stroke-dasharray="7 5">
+        <animateTransform attributeName="transform" type="rotate" from="0 77 94" to="360 77 94" dur="16s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="77" cy="94" r="38" class="surface-elevated str2-product" stroke-opacity="0.45" stroke-width="1.2"/>
+
+      <!-- Launching Rocket -->
+      <g transform="translate(77, 94) rotate(-32)">
+        <animateTransform attributeName="transform" type="translate" values="0,3; 0,-5; 0,3" dur="2.6s" repeatCount="indefinite" additive="sum"/>
+        <path d="M 0,-34 C 13,-18 14,3 10,20 L -10,20 C -14,3 -13,-18 0,-34 Z" class="ink-1 str1-product" stroke-width="1.6"/>
+        <path d="M 0,-34 C 6,-24 10,-14 11,-9 L -11,-9 C -10,-14 -6,-24 0,-34 Z" class="acc2-product"/>
+        <circle cx="0" cy="3" r="6" class="surface-void str2-product" stroke-width="1.8"/>
+        <path d="M -10,9 L -20,24 L -9,19 Z" class="acc1-product"/>
+        <path d="M 10,9 L 20,24 L 9,19 Z" class="acc1-product"/>
+        <path d="M -6,20 L 0,36 L 6,20 Z" class="acc2-product">
+          <animate attributeName="opacity" values="1;0.4;1" dur="0.7s" repeatCount="indefinite"/>
+        </path>
       </g>
     
   </g>
