@@ -1,5 +1,5 @@
 <!-- Hallmark · component: pill-button · theme: obsidian-atelier · slop test: pass -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 224 42" width="224" height="42" role="img" aria-label="LinkedIn · manishrajkamal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 202 40" width="202" height="40" role="img" aria-label="LinkedIn · manishrajkamal">
   <style>
 
     :root {
@@ -86,9 +86,9 @@
     .btn-icon { fill: none; stroke: var(--accent-linkedin); }
     .btn-icon-fill { fill: var(--accent-linkedin); }
   </style>
-  <rect x="1.5" y="1.5" width="221" height="39" rx="21" class="btn-bg" stroke-width="1.4"/>
-  <g transform="translate(16, 12)">
+  <rect x="1.5" y="1.5" width="199" height="37" rx="20" class="btn-bg" stroke-width="1.4"/>
+  <g transform="translate(14, 11)">
     <rect x="1.5" y="1.5" width="15" height="15" rx="4" class="btn-icon" stroke-width="1.6"/><line x1="5.5" y1="7.5" x2="5.5" y2="12.8" class="btn-icon" stroke-width="1.8"/><circle cx="5.5" cy="5.2" r="1" class="btn-icon-fill"/><path d="M 9,12.8 L 9,8.8 C 9,7.6 10.2,7.2 11.2,7.2 C 12.2,7.2 13,7.8 13,9 L 13,12.8" class="btn-icon" stroke-width="1.7" stroke-linecap="round"/>
   </g>
-  <text x="42" y="25.5" class="ink-1 font-body" font-size="13.5" font-weight="700">LinkedIn · manishrajkamal</text>
+  <text x="38" y="24.5" class="ink-1 font-body" font-size="12.5" font-weight="700">LinkedIn · manishrajkamal</text>
 </svg>

@@ -1,7 +1,7 @@
 <!-- Hallmark · view: domain-detail · theme: obsidian-atelier · slop test: pass -->
 
 <div align="center">
-  <img src="../assets/cards/card-ai-python.svg" width="460" alt="AI and Python Card with Animated Green Snake" />
+  <img src="../assets/cards/domain-ai-python.svg" width="460" alt="AI and Python Card with Animated Green Snake" />
   <br /><br />
   <a href="https://github.com/manish-raj-kamal"><img src="../assets/pills/nav-home.svg" height="34" alt="Profile Home" /></a>
   <a href="./fullstack.md"><img src="../assets/pills/nav-fullstack.svg" height="34" alt="Full-Stack" /></a>

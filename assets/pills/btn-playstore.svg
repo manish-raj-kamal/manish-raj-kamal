@@ -1,5 +1,5 @@
 <!-- Hallmark · component: pill-button · theme: obsidian-atelier · slop test: pass -->
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 42" width="214" height="42" role="img" aria-label="Google Play · Silent Eye">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 196 40" width="196" height="40" role="img" aria-label="Google Play · Silent Eye">
   <style>
 
     :root {
@@ -86,9 +86,9 @@
     .btn-icon { fill: none; stroke: var(--accent-android); }
     .btn-icon-fill { fill: var(--accent-android); }
   </style>
-  <rect x="1.5" y="1.5" width="211" height="39" rx="21" class="btn-bg" stroke-width="1.4"/>
-  <g transform="translate(16, 12)">
+  <rect x="1.5" y="1.5" width="193" height="37" rx="20" class="btn-bg" stroke-width="1.4"/>
+  <g transform="translate(14, 11)">
     <polygon points="4,2 15.5,9 4,16" class="btn-icon-fill"/>
   </g>
-  <text x="42" y="25.5" class="ink-1 font-body" font-size="13.5" font-weight="700">Google Play · Silent Eye</text>
+  <text x="38" y="24.5" class="ink-1 font-body" font-size="12.5" font-weight="700">Google Play · Silent Eye</text>
 </svg>

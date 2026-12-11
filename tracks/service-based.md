@@ -1,7 +1,7 @@
 <!-- Hallmark · view: domain-detail · theme: obsidian-atelier · slop test: pass -->
 
 <div align="center">
-  <img src="../assets/cards/card-service.svg" width="460" alt="Service-Based Engineering Card" />
+  <img src="../assets/cards/domain-service.svg" width="460" alt="Service-Based Engineering Card" />
   <br /><br />
   <a href="https://github.com/manish-raj-kamal"><img src="../assets/pills/nav-home.svg" height="34" alt="Profile Home" /></a>
   <a href="./fullstack.md"><img src="../assets/pills/nav-fullstack.svg" height="34" alt="Full-Stack" /></a>
