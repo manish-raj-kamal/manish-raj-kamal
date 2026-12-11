@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 380 176" width="380" height="176" role="img" aria-label="Service &amp; Enterprise">
+  <defs>
+    <linearGradient id="bg_service" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#211208"/>
+      <stop offset="100%" stop-color="#090d16"/>
+    </linearGradient>
+    <linearGradient id="acc_service" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#fb923c"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <radialGradient id="orb_service" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fb923c" stop-opacity="0.28"/>
+      <stop offset="100%" stop-color="#fb923c" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+
+  <rect x="2" y="2" width="376" height="172" rx="16" fill="url(#bg_service)" stroke="#fb923c" stroke-opacity="0.55" stroke-width="1.8"/>
+  <circle cx="315" cy="76" r="82" fill="url(#orb_service)"/>
+
+  <!-- Top Accent Bar -->
+  <rect x="22" y="16" width="54" height="4" rx="2" fill="url(#acc_service)"/>
+
+  <!-- Title & Stack -->
+  <text x="22" y="54" fill="#ffffff" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="21" font-weight="800">Service &amp; Enterprise</text>
+  <text x="22" y="80" fill="#cbd5e1" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="13" font-weight="500">Freelance · GST · Payments · RBAC</text>
+
+  <!-- Repo Count Pill -->
+  <rect x="22" y="102" width="136" height="24" rx="12" fill="#fb923c" fill-opacity="0.16" stroke="#fb923c" stroke-opacity="0.5" stroke-width="1"/>
+  <text x="90" y="118" text-anchor="middle" fill="#f8fafc" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="11" font-weight="700">8 Client Systems</text>
+
+  <!-- CTA -->
+  <text x="22" y="153" fill="#fb923c" font-family="'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="700">Jump &amp; show matching repos ↘</text>
+
+  <!-- Right Emblem -->
+  <g transform="translate(274, 24)">
+    
+      <circle cx="42" cy="48" r="38" fill="#1f1409" stroke="#f97316" stroke-width="1.5"/>
+      <!-- Cloud & Gears -->
+      <path d="M 24,52 A 9,9 0 0,1 28,35 A 13,13 0 0,1 53,33 A 10,10 0 0,1 60,52 Z" fill="#0c2d48" stroke="#38bdf8" stroke-width="1.8"/>
+      <circle cx="42" cy="58" r="10" fill="#431407" stroke="#fb923c" stroke-width="2.2" stroke-dasharray="4 3"/>
+      <circle cx="42" cy="58" r="4" fill="#fb923c"/>
+      <circle cx="57" cy="44" r="6.5" fill="#431407" stroke="#fdba74" stroke-width="1.8" stroke-dasharray="3 2.5"/>
+      <circle cx="57" cy="44" r="2.5" fill="#fdba74"/>
+    
+  </g>
+</svg>
